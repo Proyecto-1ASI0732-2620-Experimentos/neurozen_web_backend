@@ -15,11 +15,11 @@ coverage*.xml
 # IDE / editor
 .vs/
 .idea/
-.vscode/
 *.user
 
 # OS
 .DS_Store
 
 # Local secrets
-.env
+config.bat
+node_modules
